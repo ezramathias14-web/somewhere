@@ -1,0 +1,9 @@
+{
+  "description": "A mood-based place discovery platform for Jakarta that helps people find places matching their mood, with curated places, collections, an interactive map, and personal journals.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "SOMEWHERE",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "somewhere"
+}
